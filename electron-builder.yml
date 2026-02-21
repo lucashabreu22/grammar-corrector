@@ -1,0 +1,19 @@
+appId: com.lucashabreu.grammarcorrector
+productName: Grammar Corrector
+mac:
+  target:
+    - target: dmg
+      arch:
+        - universal
+  category: public.app-category.productivity
+  icon: assets/icon.icns
+directories:
+  output: dist
+files:
+  - main.js
+  - auth.js
+  - preload.js
+  - dist/renderer/**
+  - assets/**
+  - node_modules/**
+  - package.json
